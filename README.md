@@ -3,6 +3,8 @@
 
 SONIC is an autonomous Line Following Robot (LFR) project developed to follow a predefined path using sensors. This project includes multiple branches with different updates, such as adding PID control and surface adaptations to enhance the robot's tracking accuracy and stability.
 
+![SONIC Bot](demo.jpg) 
+
 ## Project Structure
 
 The project consists of the following branches:
